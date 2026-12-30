@@ -27,11 +27,11 @@
 | `icloud_photo_export.sh` | Download iCloud Photos by month, day, or date range |
 | `convert_heic.sh` | Batch convert HEIC/HEIF to JPG using macOS `sips` |
 
-- **Date-based downloads** — Specify `YYYY-MM` (month) or `YYYY-MM-DD` (day)
-- **Range support** — Use `--to` for multi-month or multi-day ranges
-- **HEIC to JPG** — Convert iPhone photos to universal JPG format
-- **Zero dependencies** — Uses macOS built-in tools + icloudpd
-- **Organized output** — Auto-creates folders like `2025-07/` or `2025-07_to_2025-09/`
+- **Date-based downloads**: Specify `YYYY-MM` (month) or `YYYY-MM-DD` (day)
+- **Range support**: Use `--to` for multi-month or multi-day ranges
+- **HEIC to JPG**: Convert iPhone photos to universal JPG format
+- **Zero dependencies**: Uses macOS built-in tools + icloudpd
+- **Organized output**: Auto-creates folders like `2025-07/` or `2025-07_to_2025-09/`
 
 ## Installation
 
@@ -119,8 +119,8 @@ rm -rf ~/.pyicloud
 
 ## Related
 
-- [icloudpd](https://github.com/icloud-photos-downloader/icloud_photos_downloader) — Underlying download engine
-- [pyicloud](https://github.com/picklepete/pyicloud) — Python iCloud API
+- [icloudpd](https://github.com/icloud-photos-downloader/icloud_photos_downloader): Underlying download engine
+- [pyicloud](https://github.com/picklepete/pyicloud): Python iCloud API
 
 ## License
 
